@@ -20,6 +20,7 @@
 
 #include <rmw_test_fixture/rmw_test_fixture.h>
 
+#include <filesystem>
 #include <map>
 #include <memory>
 #include <optional>
@@ -90,7 +91,7 @@ get_fixture_library()
   std::string library_name = rcpputils::get_platform_library_name(library);
   std::unique_ptr<rcpputils::SharedLibrary> isolation_lib = nullptr;
   try {
-    isolation_lib = std::make_unique<rcpputils::SharedLibrary>(library_name);
+    isolation_lib = std::make_unique<rcpputils::SharedLibrary>(std::filesystem::path{library_name});
   } catch (const std::runtime_error & /* e */) {
     // no library available, fall back to default isolation
   }
