@@ -2,6 +2,9 @@
 Changelog for package ament_cmake_ros
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+0.16.2 (2026-12-04)
+-------------------
+
 0.16.1 (2026-10-22)
 -------------------
 * Use the SPDX identifier Apache-2.0 in license declarations (`#69 <https://github.com/ros2/ament_cmake_ros//issues/69>`_)

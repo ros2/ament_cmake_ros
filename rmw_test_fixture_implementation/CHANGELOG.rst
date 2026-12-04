@@ -2,6 +2,11 @@
 Changelog for package rmw_test_fixture_implementation
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+0.16.2 (2026-12-04)
+-------------------
+* Use std::filesystem::path overloads from rcpputils (`#71 <https://github.com/ros2/ament_cmake_ros/issues/71>`_)
+* Contributors: Michael Carroll
+
 0.16.1 (2026-10-22)
 -------------------
 * Use the SPDX identifier Apache-2.0 in license declarations (`#69 <https://github.com/ros2/ament_cmake_ros//issues/69>`_)
